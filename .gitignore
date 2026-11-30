@@ -1,0 +1,20 @@
+node_modules
+dist
+dist-ssr
+.env
+.env.local
+*.log
+.DS_Store
+Thumbs.db
+.claude/
+
+# Raw crawl of the old WordPress site (full HTML incl. third-party scripts) - kept locally for reference only.
+# The full-size original uploads in _migration/originals ARE committed as the media archive.
+_migration/raw/
+_migration/css/
+_migration/content/
+# Raw REST listing includes the URL of the exposed plugin zip (see AUDIT.md §4).
+_migration/media-library.json
+
+# The audit describes a security exposure that is still live on the WordPress site — keep it local.
+AUDIT.md

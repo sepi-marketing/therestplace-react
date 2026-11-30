@@ -1,0 +1,169 @@
+/* ---------- Tokens ----------
+   Palette drawn from the motel itself: the logo's navy + barn red, Amish-built oak, and quilt-paper cream. */
+:root {
+  --paper: #f6f1e7;
+  --paper-2: #ece3d2;
+  --paper-3: #e2d5bd;
+  --ink: #1b2a47;
+  --ink-900: #0f1a2e;
+  --ink-700: #2c3f66;
+  --barn: #b4412c;
+  --barn-600: #95321f;
+  --barn-100: #f4ddd5;
+  --oak: #b98546;
+  --oak-600: #996a31;
+  --oak-100: #efe1c6;
+  --sage: #6d7b62;
+  --muted: #5d6371;
+  --line: rgba(27, 42, 71, 0.14);
+  --white: #fffdf8;
+
+  --font-display: 'Fraunces Variable', 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-body: 'Manrope Variable', 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --radius: 22px;
+  --radius-sm: 14px;
+  --shadow: 0 36px 70px -34px rgba(15, 26, 46, 0.5);
+  --shadow-sm: 0 14px 34px -18px rgba(15, 26, 46, 0.4);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --gutter: clamp(20px, 4vw, 56px);
+  --a11y-scale: 1;
+}
+
+/* ---------- Reset ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: auto; font-size: calc(100% * var(--a11y-scale)); }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+html.is-locked, html.is-locked body { overflow: hidden; }
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 0.2vw + 0.95rem, 1.08rem);
+  line-height: 1.72;
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+img, video, svg, iframe { display: block; max-width: 100%; }
+img { height: auto; }
+a { color: inherit; }
+button { font: inherit; color: inherit; cursor: pointer; background: none; border: 0; padding: 0; }
+input, textarea, select { font: inherit; color: inherit; }
+h1, h2, h3, h4, h5, h6 { margin: 0; font-weight: 400; line-height: 1.08; }
+p { margin: 0 0 1em; }
+p:last-child { margin-bottom: 0; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+::selection { background: var(--barn); color: var(--white); }
+:focus-visible { outline: 3px solid var(--oak); outline-offset: 3px; border-radius: 6px; }
+
+/* ---------- Typography ---------- */
+.display {
+  font-family: var(--font-display);
+  font-variation-settings: 'SOFT' 100, 'WONK' 0;
+  font-optical-sizing: auto;
+  font-weight: 420;
+  font-size: clamp(2.3rem, 4.6vw, 4.4rem);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 0.8em;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--barn);
+  line-height: 1.3;
+  margin-bottom: 1.2em;
+}
+.eyebrow::before { content: ''; width: 34px; height: 2px; background: currentColor; border-radius: 2px; }
+.center { text-align: center; }
+.lead { font-size: clamp(1.08rem, 0.4vw + 1rem, 1.28rem); line-height: 1.65; color: var(--ink); }
+.muted { color: var(--muted); }
+a:not(.btn) { text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); text-underline-offset: 3px; transition: color .2s; }
+a:not(.btn):hover { color: var(--barn); }
+strong, b { font-weight: 800; }
+
+.split { overflow: visible; }
+.split__mask { display: inline-block; overflow: hidden; vertical-align: top; padding: 0.08em 0.03em 0.06em; margin: -0.08em -0.03em -0.06em; }
+.split__word { display: inline-block; will-change: transform; }
+.sw__word { display: inline; }
+
+/* ---------- Layout ---------- */
+.container { width: 100%; max-width: 1320px; margin: 0 auto; padding: 0 var(--gutter); }
+.narrow { max-width: 940px; }
+.section { position: relative; padding: clamp(80px, 10vw, 150px) 0; }
+.section--paper2 { background: var(--paper-2); }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.skip-link { position: fixed; left: 16px; top: -60px; z-index: 300; background: var(--barn); color: var(--white); padding: 10px 16px; border-radius: 10px; font-weight: 800; transition: top .2s; }
+.skip-link:focus { top: 16px; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  --bg: var(--ink); --fg: var(--white); --hover: var(--ink-700);
+  position: relative; isolation: isolate; overflow: hidden;
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.6em;
+  padding: 0.95em 1.55em; border-radius: 999px;
+  background: var(--bg); color: var(--fg);
+  font-weight: 800; font-size: 0.92rem; letter-spacing: 0.02em; text-decoration: none; line-height: 1.2;
+  transition: transform .35s var(--ease), box-shadow .35s var(--ease), color .35s;
+  box-shadow: var(--shadow-sm);
+}
+.btn::before {
+  content: ''; position: absolute; inset: 0; z-index: -1; border-radius: inherit;
+  background: var(--hover); transform: translateY(101%); transition: transform .5s var(--ease);
+}
+.btn:hover { transform: translateY(-2px); box-shadow: var(--shadow); color: var(--hover-fg, var(--fg)); }
+.btn:hover::before { transform: translateY(0); }
+.btn svg { transition: transform .35s var(--ease); flex: none; }
+.btn:hover svg { transform: translateX(3px); }
+.btn:disabled { opacity: .6; pointer-events: none; }
+.btn--barn { --bg: var(--barn); --fg: var(--white); --hover: var(--barn-600); }
+.btn--ink { --bg: var(--ink); --fg: var(--white); --hover: var(--ink-700); }
+.btn--ghost { --bg: transparent; --fg: var(--ink); --hover: var(--ink); --hover-fg: var(--white); box-shadow: inset 0 0 0 1.5px var(--ink); }
+.btn--light { --bg: var(--white); --fg: var(--ink); --hover: var(--oak-100); }
+.btn--sm { padding: 0.7em 1.2em; font-size: 0.84rem; }
+.btn--lg { padding: 1.1em 1.9em; font-size: 0.98rem; }
+.btn--block { width: 100%; }
+
+.link-arrow { display: inline-flex; align-items: center; gap: 0.5em; font-weight: 800; text-decoration: none; color: var(--ink); }
+.link-arrow svg { transition: transform .35s var(--ease); }
+.link-arrow:hover svg { transform: translateX(4px); }
+
+/* ---------- Images ---------- */
+.img { opacity: 0; transition: opacity .9s var(--ease); }
+.img.is-loaded { opacity: 1; }
+.img--cover { width: 100%; height: 100%; object-fit: cover; }
+.parallax { overflow: hidden; height: 100%; }
+.parallax__inner { height: 120%; margin-top: -10%; }
+.parallax__inner > img { width: 100%; height: 100%; object-fit: cover; }
+
+.mask-icon {
+  display: inline-block; width: 1em; height: 1em; flex: none;
+  background: currentColor;
+  -webkit-mask: var(--icon) center / contain no-repeat;
+  mask: var(--icon) center / contain no-repeat;
+}
+
+/* ---------- Accessibility tools (replaces the WordPress accessibility plugin) ---------- */
+/* Filters go on <html>: on any other ancestor they would break position: fixed for the header. */
+html.a11y-grayscale { filter: grayscale(1); }
+html.a11y-high-contrast { filter: contrast(1.45); }
+html.a11y-negative-contrast { filter: invert(1) hue-rotate(180deg); background: #000; }
+html.a11y-negative-contrast img, html.a11y-negative-contrast iframe { filter: invert(1) hue-rotate(180deg); }
+html.a11y-light-bg { --paper: #ffffff; --paper-2: #ffffff; --paper-3: #f4f4f4; --ink: #000; --ink-900: #000; --muted: #222; }
+html.a11y-light-bg .amenities, html.a11y-light-bg .footer, html.a11y-light-bg .curtain { background: #fff !important; color: #000 !important; }
+html.a11y-light-bg .amenities .display, html.a11y-light-bg .amenity__label, html.a11y-light-bg .footer * { color: #000 !important; }
+html.a11y-links-underline a { text-decoration: underline !important; text-decoration-thickness: 2px !important; }
+html.a11y-readable-font { --font-display: Verdana, Arial, Helvetica, sans-serif; --font-body: Verdana, Arial, Helvetica, sans-serif; }
+html.a11y-readable-font .display { letter-spacing: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}

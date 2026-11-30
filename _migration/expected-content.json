@@ -1,0 +1,851 @@
+{
+ "/": [
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "welcometo"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "derruheblatzmotel"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "therestplace"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "welcometoderruheblatzmotel"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "makeyourstayunforgettable"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "discoverourroom"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "onequeenbednonsmoking"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "startfrom$75/night"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "03maxguest"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "01bedroom"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "1onequeen"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "twoqueenbedsnonsmoking"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "startfrom$85/night"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "04maxguest"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "01bedroom"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "2queenbeds"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "twodoublebedshandicapaccessible"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "startfrom$85/night"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "04maxguest"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "01bedroom"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "2doublebeds"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "listofamenities"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "duringyourstay"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "oakfurniture"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "free&unlimitedwifi"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "refrigerator"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "craft/giftshop"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "freehotbreakfast"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "handicappedroom"
+  },
+  {
+   "kind": "text",
+   "t": "builtby16amishfamiliesit’scalledthe“therestplace”andwithallthereistoseeanddoinourquaintlittletown,you’llbereadytokickoffyourshoesattheendofthedayandsettleinforaquietnight.eachofthe30roomsfeaturealloakfurniturebuiltbythelocalamishfamilies."
+  },
+  {
+   "kind": "text",
+   "t": "aftershoppingthelocalcraft&giftshops,seeingthesightsandenjoyingtheareaactivitiesyou’llbereadyforsomerelaxationatderruheblatz,or“therestplace”.16amishfamiliesworkedtogethertoconstructthemotel,withthatcharacteristicamishquality.allofourroomswillmakeyoufeelrightathomeattheendofalongdaywithlocallyhandcraftedfurniture,awarmcountryfeelandalltheaccommodationsyou’llneed!"
+  },
+  {
+   "kind": "text",
+   "t": "forfurtherinformation,feelfreetocontactusat(260)768-7750."
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/logo-der-ruhe-blatz-motel-the-rest-place.jpeg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/12085_20200302190826_0876138001583176106_766_SAM_0517-768x576-1.png"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/12085_20200303185312_0611753001583261592_442_SAM_0495-1.png"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/SAM_0483-768x576-1.jpg"
+  }
+ ],
+ "/about-us/": [
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "aboutus"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "aboutderruheblatzmotel"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "we'regonnamakethisplaceyourhome"
+  },
+  {
+   "kind": "text",
+   "t": "aftershoppingthelocalcraft&giftshops,seeingthesightsandenjoyingtheareaactivieiesyou’llbereadyforsomerelaxationatderruheblatz,or“therestplace”.16amishfamiliesworkedtogethertoconstructthemotel,withthatcharacteristicamishquality.allofourroomswillmakeyoufeelrightathomeattheendofalongdaywithlocallyhandcraftedfurniture,awarmcountryfeelandalltheaccomodationsyou’llneed!"
+  },
+  {
+   "kind": "text",
+   "t": "forfurterinformation,feelfreetocontactusat(260)768-7750."
+  },
+  {
+   "kind": "text",
+   "t": "wehadstayedattheshipshewanacampgroundsouththisfall.wehadaverygoodexperiencewiththem.wewerecomingbackintownbutthecampgroundwasclosedfortheseason."
+  },
+  {
+   "kind": "text",
+   "t": "debbiehargrove"
+  },
+  {
+   "kind": "text",
+   "t": "googlereview"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/282725_5602933.jpg"
+  }
+ ],
+ "/attractions/": [
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "attractions"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "attractions"
+  },
+  {
+   "kind": "text",
+   "t": "shipshewanacampgroundsouthpark"
+  },
+  {
+   "kind": "text",
+   "t": "featuringover150rvandcampingsites,wecanaccommodateyounomatterhowbigorsmallyourrigmaybe.thisprofessionallymanagedparkfeaturestwopavilions,alaundromat,anrvwashbay,picnictables,freewi-fi,50/30/20ampelectricalservice,sewer,waterandadumpstation."
+  },
+  {
+   "kind": "text",
+   "t": "auctionandfleamarket"
+  },
+  {
+   "kind": "text",
+   "t": "tradingplaceofamerica,e9onthemapmidwest’slargestfleamarket,tues7am-5pm&wed7am-3pm,(may2-nov12006).antiqueauctionandlivestockauctioneachwed:horseauctioneachfri,yearround.260.768.4129"
+  },
+  {
+   "kind": "text",
+   "t": "bluegatetheater"
+  },
+  {
+   "kind": "text",
+   "t": "riegseckermarketplacec6onthemapoutstandingentertainment!southerngospel,comedy,country,andmore.familyfriendly,dinnerpackagesavailable.eveningandmatineeperformances,callorvisitourwebsitefordatesandtimes.888.447.4725"
+  },
+  {
+   "kind": "text",
+   "t": "buggylanetours/shipshewanacarriagecompany"
+  },
+  {
+   "kind": "text",
+   "t": "harrisonstreetshopsd5onthemapbuggyridestoamishfarms,schools,furniture/buggyshops,dinners.bicycling/riverraftingtrips,motorcoachavailabletoairport/amtrak.grouprates.german/englishspeakingstep-onguideservices.877.825.5474or574.238.4498mobile."
+  },
+  {
+   "kind": "text",
+   "t": "courtyardofarts,featuringjerry’seggs"
+  },
+  {
+   "kind": "text",
+   "t": "workingartisanvillage.experiencelocalcrafterscreating:lacecarvedeggshells,woodentops,handmadebrooms.historicblacksmith.antiques.visitingartist,musicians.aplaceofdiscovery!574.538.9241www.jerryseggs.comwww.courtyardofarts.com"
+  },
+  {
+   "kind": "text",
+   "t": "menno-hof"
+  },
+  {
+   "kind": "text",
+   "t": "b10onthemapthemennoniteamishstorytoldwithinspirationalandeducationalmultimediainhistoricalenvironments.grouptoursmaybearranged.260.768.4117www.mennohof.org"
+  },
+  {
+   "kind": "text",
+   "t": "miller’sbuggylinetours"
+  },
+  {
+   "kind": "text",
+   "t": "yodershoppingcenterb8onthemapofferingamishcountrytours,farmtours,buggyrides,step-onguides,ourfamousbuggyridetoamishhomesfordinner(tue&wedonly).grouprates.888.44buggywww.buggyline.com"
+  },
+  {
+   "kind": "text",
+   "t": "mousetrappuppettheater"
+  },
+  {
+   "kind": "text",
+   "t": "davismercantilee4onthemaptakeanentertainingbreakinshipshewana.featuringmarionetteshowsforchildrenandadults.thirdfloorofthedavismercantile.checkwebsiteorcallforschedule.260.768.4968www.mousetraptheater.org"
+  },
+  {
+   "kind": "text",
+   "t": "riegseckerbuggyridesandtours"
+  },
+  {
+   "kind": "text",
+   "t": "riegseckermarketplacec7onthemapbuggyandcarriageridesleaveregularlyfromthebluegate.also,furniturefactorytours,watchhandcraftedfurniturebeingmade,tourtime:1pmmon-fri.allticketsavailableatthebluegateticketbooth.888.447.4725"
+  },
+  {
+   "kind": "text",
+   "t": "davismercantile,shipshewanacarousel"
+  },
+  {
+   "kind": "text",
+   "t": "enjoyour1906dentzelcarouselfeaturinghandcarvedfarmanimals,andnestledamong24shopsincludingjojo’spretzels,lolly’sfabrics,chocolatesandmore!260.768.7300"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/15589_9765_med.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/tops-700x525-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/logo-hospitality-blue.png"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/Buggy-Lane-Tours.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/download.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/menno-hof-spring.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/PAGE1042_IMG_0033.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/download-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/348s.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/100_0568.jpg"
+  }
+ ],
+ "/contact/": [
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "contact"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "information"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "contactdetails"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "1195s.vanburenstreetshipshewana,in46565"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "info@derruheblatzmotel.com"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "let'sgo"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "getintouch"
+  },
+  {
+   "kind": "text",
+   "t": "(260)768-7750"
+  },
+  {
+   "kind": "text",
+   "t": "name"
+  },
+  {
+   "kind": "text",
+   "t": "first"
+  },
+  {
+   "kind": "text",
+   "t": "last"
+  },
+  {
+   "kind": "text",
+   "t": "email"
+  },
+  {
+   "kind": "text",
+   "t": "commentormessage"
+  },
+  {
+   "kind": "text",
+   "t": "submit"
+  }
+ ],
+ "/gallery/": [
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "gallery"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/Breakfast-1-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/Breakfast-2-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/Breakfast-3-1-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/front-view-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/SAM_0479-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/SAM_0480-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/SAM_0481-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/SAM_0482-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/SAM_0484-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/SAM_0485-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/SAM_0504-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/SAM_0505-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/SAM_0508-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/SAM_0513-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/SAM_0517-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/SAM_0567-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/SAM_0569-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/SAM_0578-1-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/SAM_0579-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/SAM_0582-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/SAM_0588-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/SAM_1988-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/SAM_1993-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/SAM_1998-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/SAM_2079-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/SAM_2081-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/SAM_2083-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/SAM_2134-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/SAM_2188-1024x768-1.jpg"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/SAM_2195-1024x768-1.jpg"
+  }
+ ],
+ "/one-queen-non-smoking/": [
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "onequeennonsmoking"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "03maxguest"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "1bedroom"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "startfrom$75/night"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "roomdescription"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "amenities"
+  },
+  {
+   "kind": "text",
+   "t": "onequeenbednonsmokingroom.withfreehotbreakfast,wi-fi,refrigarator,microwave,coffeemaker,hairdryer,ironandironingboard.32′lglcdtvsatellitewithespn."
+  },
+  {
+   "kind": "text",
+   "t": "lcdtv"
+  },
+  {
+   "kind": "text",
+   "t": "airconditioner"
+  },
+  {
+   "kind": "text",
+   "t": "complimentaryhotdrinks"
+  },
+  {
+   "kind": "text",
+   "t": "hairdryer"
+  },
+  {
+   "kind": "text",
+   "t": "ironandironingboard"
+  },
+  {
+   "kind": "text",
+   "t": "microwave"
+  },
+  {
+   "kind": "text",
+   "t": "petsallowed"
+  },
+  {
+   "kind": "text",
+   "t": "refrigerator"
+  },
+  {
+   "kind": "text",
+   "t": "roomnonsmoking"
+  },
+  {
+   "kind": "text",
+   "t": "satellitewithespn"
+  },
+  {
+   "kind": "text",
+   "t": "wi-fi"
+  },
+  {
+   "kind": "text",
+   "t": "coffeemaker"
+  },
+  {
+   "kind": "text",
+   "t": "freehotbreakfast"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/12085_20200302190826_0876138001583176106_766_SAM_0517-750x460-1.png"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/12085_20200302190728_0620325001583176048_869_SAM_0504.png"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/12085_20200302190755_0733457001583176075_669_SAM_0508.png"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/12085_20200302190826_0876138001583176106_766_SAM_0517-750x460-2.png"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/12085_20200302190826_0876138001583176106_766_SAM_0517.png"
+  }
+ ],
+ "/two-double-beds-handicap-accessible/": [
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "twodoublebedshandicapaccessible"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "04maxguest"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "1bedroom"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "startfrom$85pernight"
+  },
+  {
+   "kind": "heading",
+   "tag": "h4",
+   "t": "roomdescription"
+  },
+  {
+   "kind": "heading",
+   "tag": "h4",
+   "t": "maximumguestallowed:4guests/room"
+  },
+  {
+   "kind": "heading",
+   "tag": "h4",
+   "t": "amenities"
+  },
+  {
+   "kind": "text",
+   "t": "twodoublebednonsmokingroomhandicape–wheelchairaccssesibleandwalkingshower.withfreehotbreakfast,wi-fi,refrigarator,microwave,coffeemaker,hairdryer,ironandironingboard.32′lglcdtvsatellitewithespn."
+  },
+  {
+   "kind": "text",
+   "t": "lcdtv"
+  },
+  {
+   "kind": "text",
+   "t": "airconditioner"
+  },
+  {
+   "kind": "text",
+   "t": "complimentaryhotdrinks"
+  },
+  {
+   "kind": "text",
+   "t": "hairdryer"
+  },
+  {
+   "kind": "text",
+   "t": "ironandironingboard"
+  },
+  {
+   "kind": "text",
+   "t": "microwave"
+  },
+  {
+   "kind": "text",
+   "t": "petsallowed"
+  },
+  {
+   "kind": "text",
+   "t": "refrigerator"
+  },
+  {
+   "kind": "text",
+   "t": "roomnonsmoking"
+  },
+  {
+   "kind": "text",
+   "t": "satellitewithespn"
+  },
+  {
+   "kind": "text",
+   "t": "wi-fi"
+  },
+  {
+   "kind": "text",
+   "t": "coffeemaker"
+  },
+  {
+   "kind": "text",
+   "t": "freehotbreakfast"
+  }
+ ],
+ "/two-queen-beds-non-smoking/": [
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "twoqueenbedsnonsmoking"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "04maxguest"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "1bedroom"
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "t": "startfrom$85/night"
+  },
+  {
+   "kind": "heading",
+   "tag": "h3",
+   "t": "descriptions"
+  },
+  {
+   "kind": "heading",
+   "tag": "h3",
+   "t": "amenities"
+  },
+  {
+   "kind": "text",
+   "t": "twoqueenbednonsmokingroom.withfreehotbreakfast,wi-fi,coffeemaker,refrigerator,microwave,hairdryer,ironandironingboard.32′lglcdtvsatellitewithespn."
+  },
+  {
+   "kind": "text",
+   "t": "lcdtv"
+  },
+  {
+   "kind": "text",
+   "t": "airconditioner"
+  },
+  {
+   "kind": "text",
+   "t": "complimentaryhotdrinks"
+  },
+  {
+   "kind": "text",
+   "t": "hairdryer"
+  },
+  {
+   "kind": "text",
+   "t": "ironandironingboard"
+  },
+  {
+   "kind": "text",
+   "t": "microwave"
+  },
+  {
+   "kind": "text",
+   "t": "petsallowed"
+  },
+  {
+   "kind": "text",
+   "t": "refrigerator"
+  },
+  {
+   "kind": "text",
+   "t": "roomnonsmoking"
+  },
+  {
+   "kind": "text",
+   "t": "satellitewithespn"
+  },
+  {
+   "kind": "text",
+   "t": "wi-fi"
+  },
+  {
+   "kind": "text",
+   "t": "coffeemaker"
+  },
+  {
+   "kind": "text",
+   "t": "freehotbreakfast"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/12085_20200303185324_0736265001583261604_58_SAM_0497.png"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/12085_20200303185305_0263019001583261585_586_SAM_0494.png"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/12085_20200303185312_0611753001583261592_442_SAM_0495-1-750x460-1.png"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/12085_20200303185312_0611753001583261592_442_SAM_0495-1-1.png"
+  },
+  {
+   "kind": "image",
+   "key": "2024/05/12085_20200303185324_0736265001583261604_58_SAM_0497-1.png"
+  }
+ ]
+}
