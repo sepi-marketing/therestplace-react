@@ -17,7 +17,6 @@ export default async function handler(req, res) {
       body: JSON.stringify({
         from: process.env.RESEND_FROM || 'The Rest Place <website@therestplace.com>',
         to: ['info@derruheblatzmotel.com'],
-        bcc: ['ricardo@sepub.com'],
         reply_to: email,
         subject: 'Website contact – ' + first + ' ' + last,
         text: 'Name: ' + first + ' ' + last + '\nEmail: ' + email + '\n\n' + message
